@@ -1,7 +1,7 @@
 lazy val sbtSettings = Project("sbt-settings", file("."))
   .enablePlugins(BuildInfoPlugin)
   .settings(
-    majorVersion     := 4,
+    majorVersion     := 5,
     isPublicArtefact := true,
     sbtPlugin        := true,
     scalaVersion     := "2.12.21",
