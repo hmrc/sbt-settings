@@ -15,8 +15,8 @@
  */
 package uk.gov.hmrc
 
-import de.heikoseeberger.sbtheader.AutomateHeaderPlugin.autoImport.automateHeaderSettings
-import de.heikoseeberger.sbtheader.HeaderPlugin.autoImport.headerSettings
+import sbtheader.AutomateHeaderPlugin.autoImport.automateHeaderSettings
+import sbtheader.HeaderPlugin.autoImport.headerSettings
 import sbt._
 import sbt.Keys._
 import sbt.Tests.{Group, SubProcess}
